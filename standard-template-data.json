@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.4.0",
-    "generatedAt": "2026-12-11T06:19:47.034283424Z",
+    "version": "1.5.0",
+    "generatedAt": "2026-12-11T06:22:04.537601689Z",
     "templateType": "trip_i",
     "propertyId": "6e0586fd-69c2-4b66-9a29-62e0d6cc7ba5",
     "homepageId": "01a1b8a4-3206-7dd9-b9fa-ccc17123129d"
@@ -1816,7 +1816,96 @@
             {
               "hero": {
                 "title": "",
-                "images": [ ],
+                "images": [
+                  {
+                    "id": "01a263c4-0db1-7999-b576-1ba163f5e946",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1b8a4-3206-7dd9-b9fa-ccc17123129d/index_hero/1796970122272-qou1vopxjj.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a263c4-0dab-74fe-a76f-56afc2681421",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1b8a4-3206-7dd9-b9fa-ccc17123129d/index_hero/1796970122247-5id0v659ov.jpg",
+                    "sortOrder": 1,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a263c4-0daa-7a08-b2ac-fce2139b0fac",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1b8a4-3206-7dd9-b9fa-ccc17123129d/index_hero/1796970122250-gq94o95n3t.jpg",
+                    "sortOrder": 2,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a263c4-0d74-72c1-9972-3bd8c4489b96",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1b8a4-3206-7dd9-b9fa-ccc17123129d/index_hero/1796970122250-h8ju00gzx3.jpg",
+                    "sortOrder": 3,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a263c4-0db3-7cdb-b5e0-5af08550e1f3",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1b8a4-3206-7dd9-b9fa-ccc17123129d/index_hero/1796970122270-bhcgumr812.jpg",
+                    "sortOrder": 4,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a263c4-0e50-74a8-9e7a-9e3acb9dceac",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1b8a4-3206-7dd9-b9fa-ccc17123129d/index_hero/1796970122272-zjgs1jefjz.jpg",
+                    "sortOrder": 5,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a263c4-0db3-7e9d-9f23-b0523c514735",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1b8a4-3206-7dd9-b9fa-ccc17123129d/index_hero/1796970122274-joywslr2sm.jpg",
+                    "sortOrder": 6,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a263c4-0df2-7e69-a227-33986b8c091b",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1b8a4-3206-7dd9-b9fa-ccc17123129d/index_hero/1796970122252-i35h4dkfwj.jpg",
+                    "sortOrder": 7,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a263c4-0d8d-7ecc-987e-1802118a49b3",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1b8a4-3206-7dd9-b9fa-ccc17123129d/index_hero/1796970122263-m0gxwabsu9.jpg",
+                    "sortOrder": 8,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a263c4-0e1a-7277-88ef-04b3cdffdda0",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1b8a4-3206-7dd9-b9fa-ccc17123129d/index_hero/1796970122278-omjfxrb90c.jpg",
+                    "sortOrder": 9,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a263c4-0dae-72cd-a9dd-e4d1bf3e7710",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1b8a4-3206-7dd9-b9fa-ccc17123129d/index_hero/1796970122268-jiaoogbana.jpg",
+                    "sortOrder": 10,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
                 "videos": [ ],
                 "mediaType": "image",
                 "description": "분주하고 지친 도시인에게 일상탈출을 위한 편안한 휴식처,\n고성 리틀스퀘어 오션뷰 스파 펜션"
